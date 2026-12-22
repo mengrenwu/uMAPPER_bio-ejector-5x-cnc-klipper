@@ -30,7 +30,7 @@ bio-ejector-5x-cnc-klipper/
 | [Firmware](Firmware/README.md) | Klipper machine configuration and control macros. |
 | [Documentation](Documentation/README.md) | Project overview, development status, and usage documentation. |
 
-Start with the [project documentation](Documentation/README.md) for the current scope and development status.
+Start with the [project documentation](Documentation/README.md) for the current scope and development status. See the [Tang Lab Internal User Manual](Documentation/Tang-Lab-Internal-User-Manual.md) for CAD downloads and configuration files.
 
 ## Project Notice
 

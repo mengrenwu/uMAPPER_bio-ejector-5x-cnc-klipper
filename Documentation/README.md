@@ -24,7 +24,7 @@ This project is in early development. The repository currently contains Klipper 
 
 ## Usage
 
-Complete installation, calibration, and operating instructions are coming soon. See the [firmware documentation](../Firmware/README.md) for an inventory of the existing configuration files and their relationships.
+The [Tang Lab Internal User Manual](Tang-Lab-Internal-User-Manual.md) covers CAD model selection, STL downloads, and configuration files. Installation, calibration, and operating instructions are still in development.
 
 ## Project Notice
 
