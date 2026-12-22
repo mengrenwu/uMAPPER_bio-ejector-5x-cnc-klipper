@@ -1,8 +1,15 @@
 # Tang Lab Internal User Manual
 
-This public draft helps Tang Lab members find and download files for the uMAPPER five-axis CNC system. Installation, calibration, and operating procedures are still in development.
+This public draft covers the uMAPPER five-axis CNC system used in Tang Lab. Photos and instructions for each machine version are still in preparation.
 
-## Find a CAD model
+[CNC V1](#cnc-v1) · [CNC V2](#cnc-v2) · [CNC V3](#cnc-v3) · [CNC V4](#cnc-v4)
+
+<details>
+<summary><strong>Reference — CAD models, STL downloads, and configuration files</strong></summary>
+
+The files below are grouped by component. A revision number in a part filename identifies the part revision. It does not establish compatibility with a particular CNC version.
+
+**Find a CAD model**
 
 | Part | Where to look |
 | --- | --- |
@@ -13,12 +20,30 @@ This public draft helps Tang Lab members find and download files for the uMAPPER
 | GT2 clamp, NEMA 17 motor mount plate, and XY interface | [Structural components](../Hardware/CAD/StructuralComponents/) |
 | Linear stages | [Belt-driven stage](../Hardware/CAD/BeltDrivenLinearStages/) and [Z-axis stage](../Hardware/CAD/LeadScrewStages/) |
 
-## Download the STL files
+**Download the STL files**
 
 The repository stores STL models in Git Large File Storage (Git LFS). If you open an STL and see a few lines of text beginning with `version https://git-lfs.github.com/spec/v1`, you have a pointer file. Follow the [CAD download instructions](../Hardware/CAD/README.md#downloading-models) to retrieve the model.
 
 When sharing a model with another lab member, include its full filename and revision so both of you can identify the same part.
 
-## Find the configuration files
+**Find the configuration files**
 
 The five-axis configuration [printer.cfg](../Firmware/config/printer.cfg) includes [mainsail.cfg](../Firmware/config/mainsail.cfg). The [firmware guide](../Firmware/README.md) lists the separate example configurations and explains how the files relate to one another.
+
+</details>
+
+## CNC V1
+
+[CNC V1 image folder](images/cnc-v1/)
+
+## CNC V2
+
+[CNC V2 image folder](images/cnc-v2/)
+
+## CNC V3
+
+[CNC V3 image folder](images/cnc-v3/)
+
+## CNC V4
+
+[CNC V4 image folder](images/cnc-v4/)
