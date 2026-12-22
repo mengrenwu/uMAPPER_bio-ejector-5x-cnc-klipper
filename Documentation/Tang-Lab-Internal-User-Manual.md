@@ -1,8 +1,10 @@
 # Tang Lab Internal User Manual
 
-This public draft covers the uMAPPER five-axis CNC system used in Tang Lab. Photos and instructions for each machine version are still in preparation.
+![Tang Lab CNC platforms. V1 is the original five-axis CNC in the tissue room. The upgraded five-axis V2 and the three-axis V3 E-Claw are in the main lab (Room 210).](images/cnc-platforms-v1-v3.png)
 
 [CNC V1](#cnc-v1) · [CNC V2](#cnc-v2) · [CNC V3](#cnc-v3) · [CNC V4](#cnc-v4)
+
+This draft introduces the uMAPPER CNC platforms used in Tang Lab. Operating instructions for each version are in preparation.
 
 <details>
 <summary><strong>Reference — CAD models, STL downloads, and configuration files</strong></summary>
